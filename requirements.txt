@@ -1,0 +1,5 @@
+# Only needed to send spans to Sentry; the agent itself is stdlib-only
+# and runs (with a local span log) without it.
+# Pinned <3: the demo uses the v2 start_transaction/start_span API
+# (removed in sentry-sdk 3.x).
+sentry-sdk>=2.0,<3
